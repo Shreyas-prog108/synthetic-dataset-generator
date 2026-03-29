@@ -1,0 +1,9 @@
+# Core HTTP client
+requests>=2.31.0
+
+# Progress bar
+tqdm>=4.66.0
+
+# Type-checking stubs (optional, for IDE support)
+types-requests>=2.31.0
+dotenv
